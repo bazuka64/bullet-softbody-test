@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{52919FCE-F4A5-3D03-A750-C308DFB5D108}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>dakimakura</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\pentan\Desktop\bullet\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">dakimakura.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">dakimakura</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <LocalDebuggerEnvironment Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">PATH=;%PATH%</LocalDebuggerEnvironment>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\pentan\Desktop\bullet\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">dakimakura.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">dakimakura</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <LocalDebuggerEnvironment Condition="'$(Configuration)|$(Platform)'=='Release|x64'">PATH=C:/Users/pentan/.conan2/p/b/bulle4e14d26a6b243/p/bin;C:/Users/pentan/.conan2/p/b/glfw1cb7b3ad81b4e/p/bin;C:/Users/pentan/.conan2/p/b/glewb64ce4e9a2286/p/bin;%PATH%</LocalDebuggerEnvironment>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\pentan\Desktop\bullet\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">dakimakura.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">dakimakura</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <LocalDebuggerEnvironment Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">PATH=;%PATH%</LocalDebuggerEnvironment>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\pentan\Desktop\bullet\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">dakimakura.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">dakimakura</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+    <LocalDebuggerEnvironment Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">PATH=;%PATH%</LocalDebuggerEnvironment>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ProcessorNumber>4</ProcessorNumber>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary></RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NOMINMAX;_USE_MATH_DEFINES;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;NOMINMAX;_USE_MATH_DEFINES;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/pentan/Desktop/bullet/build/Debug/dakimakura.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/pentan/Desktop/bullet/build/Debug/dakimakura.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/pentan/.conan2/p/b/bulle4e14d26a6b243/p/include" /external:I "C:/Users/pentan/.conan2/p/b/bulle4e14d26a6b243/p/include/bullet" /external:I "C:/Users/pentan/.conan2/p/b/glfw1cb7b3ad81b4e/p/include" /external:I "C:/Users/pentan/.conan2/p/b/glewb64ce4e9a2286/p/include" /external:I "C:/Users/pentan/.conan2/p/glmee168c829b0e6/p/include" /external:I "C:/Users/pentan/.conan2/p/stb6342cecb318f5/p/include" /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ProcessorNumber>4</ProcessorNumber>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;_USE_MATH_DEFINES;GLEW_STATIC;STB_TEXTEDIT_KEYTYPE=unsigned;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;_USE_MATH_DEFINES;GLEW_STATIC;STB_TEXTEDIT_KEYTYPE=unsigned;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\include;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\include\bullet;C:\Users\pentan\.conan2\p\b\glfw1cb7b3ad81b4e\p\include;C:\Users\pentan\.conan2\p\b\glewb64ce4e9a2286\p\include;C:\Users\pentan\.conan2\p\glmee168c829b0e6\p\include;C:\Users\pentan\.conan2\p\stb6342cecb318f5\p\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\include;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\include\bullet;C:\Users\pentan\.conan2\p\b\glfw1cb7b3ad81b4e\p\include;C:\Users\pentan\.conan2\p\b\glewb64ce4e9a2286\p\include;C:\Users\pentan\.conan2\p\glmee168c829b0e6\p\include;C:\Users\pentan\.conan2\p\stb6342cecb318f5\p\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\Bullet3OpenCL_clew.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\Bullet3Dynamics.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\Bullet3Collision.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\Bullet3Geometry.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\Bullet2FileLoader.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\BulletSoftBody.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\BulletDynamics.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\BulletCollision.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\BulletInverseDynamics.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\LinearMath.lib;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\Bullet3Common.lib;C:\Users\pentan\.conan2\p\b\glfw1cb7b3ad81b4e\p\lib\glfw3.lib;gdi32.lib;C:\Users\pentan\.conan2\p\b\glewb64ce4e9a2286\p\lib\libglew32.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/pentan/.conan2/p/b/bulle4e14d26a6b243/p/lib;C:/Users/pentan/.conan2/p/b/bulle4e14d26a6b243/p/lib/$(Configuration);C:/Users/pentan/.conan2/p/b/glfw1cb7b3ad81b4e/p/lib;C:/Users/pentan/.conan2/p/b/glfw1cb7b3ad81b4e/p/lib/$(Configuration);C:/Users/pentan/.conan2/p/b/glewb64ce4e9a2286/p/lib;C:/Users/pentan/.conan2/p/b/glewb64ce4e9a2286/p/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/pentan/Desktop/bullet/build/Release/dakimakura.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/pentan/Desktop/bullet/build/Release/dakimakura.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ProcessorNumber>4</ProcessorNumber>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary></RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;_USE_MATH_DEFINES;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;_USE_MATH_DEFINES;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/pentan/Desktop/bullet/build/MinSizeRel/dakimakura.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/pentan/Desktop/bullet/build/MinSizeRel/dakimakura.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ProcessorNumber>4</ProcessorNumber>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary></RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;_USE_MATH_DEFINES;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;_USE_MATH_DEFINES;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/pentan/Desktop/bullet/build/RelWithDebInfo/dakimakura.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/pentan/Desktop/bullet/build/RelWithDebInfo/dakimakura.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\pentan\Desktop\bullet\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/pentan/Desktop/bullet/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/pentan/Desktop/bullet -BC:/Users/pentan/Desktop/bullet/build --check-stamp-file C:/Users/pentan/Desktop/bullet/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\cmake\bullet\conan-official-bullet3-variables.cmake;C:\Users\pentan\Desktop\bullet\Bullet-Target-release.cmake;C:\Users\pentan\Desktop\bullet\Bullet-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\BulletConfig.cmake;C:\Users\pentan\Desktop\bullet\BulletConfigVersion.cmake;C:\Users\pentan\Desktop\bullet\BulletTargets.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeSystem.cmake;C:\Users\pentan\Desktop\bullet\cmakedeps_macros.cmake;C:\Users\pentan\Desktop\bullet\conan_toolchain.cmake;C:\Users\pentan\Desktop\bullet\glew-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glew-config-version.cmake;C:\Users\pentan\Desktop\bullet\glew-config.cmake;C:\Users\pentan\Desktop\bullet\glew-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glewTargets.cmake;C:\Users\pentan\Desktop\bullet\glfw3-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config-version.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config.cmake;C:\Users\pentan\Desktop\bullet\glfw3-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glfw3Targets.cmake;C:\Users\pentan\Desktop\bullet\glm-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glm-config-version.cmake;C:\Users\pentan\Desktop\bullet\glm-config.cmake;C:\Users\pentan\Desktop\bullet\glm-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glmTargets.cmake;C:\Users\pentan\Desktop\bullet\glu-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glu-config-version.cmake;C:\Users\pentan\Desktop\bullet\glu-config.cmake;C:\Users\pentan\Desktop\bullet\glu-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\gluTargets.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-Target-release.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config-version.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\opengl_systemTargets.cmake;C:\Users\pentan\Desktop\bullet\stb-Target-release.cmake;C:\Users\pentan\Desktop\bullet\stb-config-version.cmake;C:\Users\pentan\Desktop\bullet\stb-config.cmake;C:\Users\pentan\Desktop\bullet\stb-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\stbTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\pentan\Desktop\bullet\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/pentan/Desktop/bullet/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/pentan/Desktop/bullet -BC:/Users/pentan/Desktop/bullet/build --check-stamp-file C:/Users/pentan/Desktop/bullet/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\cmake\bullet\conan-official-bullet3-variables.cmake;C:\Users\pentan\Desktop\bullet\Bullet-Target-release.cmake;C:\Users\pentan\Desktop\bullet\Bullet-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\BulletConfig.cmake;C:\Users\pentan\Desktop\bullet\BulletConfigVersion.cmake;C:\Users\pentan\Desktop\bullet\BulletTargets.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeSystem.cmake;C:\Users\pentan\Desktop\bullet\cmakedeps_macros.cmake;C:\Users\pentan\Desktop\bullet\conan_toolchain.cmake;C:\Users\pentan\Desktop\bullet\glew-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glew-config-version.cmake;C:\Users\pentan\Desktop\bullet\glew-config.cmake;C:\Users\pentan\Desktop\bullet\glew-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glewTargets.cmake;C:\Users\pentan\Desktop\bullet\glfw3-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config-version.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config.cmake;C:\Users\pentan\Desktop\bullet\glfw3-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glfw3Targets.cmake;C:\Users\pentan\Desktop\bullet\glm-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glm-config-version.cmake;C:\Users\pentan\Desktop\bullet\glm-config.cmake;C:\Users\pentan\Desktop\bullet\glm-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glmTargets.cmake;C:\Users\pentan\Desktop\bullet\glu-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glu-config-version.cmake;C:\Users\pentan\Desktop\bullet\glu-config.cmake;C:\Users\pentan\Desktop\bullet\glu-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\gluTargets.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-Target-release.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config-version.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\opengl_systemTargets.cmake;C:\Users\pentan\Desktop\bullet\stb-Target-release.cmake;C:\Users\pentan\Desktop\bullet\stb-config-version.cmake;C:\Users\pentan\Desktop\bullet\stb-config.cmake;C:\Users\pentan\Desktop\bullet\stb-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\stbTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\pentan\Desktop\bullet\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/pentan/Desktop/bullet/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/pentan/Desktop/bullet -BC:/Users/pentan/Desktop/bullet/build --check-stamp-file C:/Users/pentan/Desktop/bullet/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\cmake\bullet\conan-official-bullet3-variables.cmake;C:\Users\pentan\Desktop\bullet\Bullet-Target-release.cmake;C:\Users\pentan\Desktop\bullet\Bullet-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\BulletConfig.cmake;C:\Users\pentan\Desktop\bullet\BulletConfigVersion.cmake;C:\Users\pentan\Desktop\bullet\BulletTargets.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeSystem.cmake;C:\Users\pentan\Desktop\bullet\cmakedeps_macros.cmake;C:\Users\pentan\Desktop\bullet\conan_toolchain.cmake;C:\Users\pentan\Desktop\bullet\glew-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glew-config-version.cmake;C:\Users\pentan\Desktop\bullet\glew-config.cmake;C:\Users\pentan\Desktop\bullet\glew-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glewTargets.cmake;C:\Users\pentan\Desktop\bullet\glfw3-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config-version.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config.cmake;C:\Users\pentan\Desktop\bullet\glfw3-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glfw3Targets.cmake;C:\Users\pentan\Desktop\bullet\glm-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glm-config-version.cmake;C:\Users\pentan\Desktop\bullet\glm-config.cmake;C:\Users\pentan\Desktop\bullet\glm-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glmTargets.cmake;C:\Users\pentan\Desktop\bullet\glu-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glu-config-version.cmake;C:\Users\pentan\Desktop\bullet\glu-config.cmake;C:\Users\pentan\Desktop\bullet\glu-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\gluTargets.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-Target-release.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config-version.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\opengl_systemTargets.cmake;C:\Users\pentan\Desktop\bullet\stb-Target-release.cmake;C:\Users\pentan\Desktop\bullet\stb-config-version.cmake;C:\Users\pentan\Desktop\bullet\stb-config.cmake;C:\Users\pentan\Desktop\bullet\stb-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\stbTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\pentan\Desktop\bullet\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/pentan/Desktop/bullet/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/pentan/Desktop/bullet -BC:/Users/pentan/Desktop/bullet/build --check-stamp-file C:/Users/pentan/Desktop/bullet/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindOpenGL.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\pentan\.conan2\p\b\bulle4e14d26a6b243\p\lib\cmake\bullet\conan-official-bullet3-variables.cmake;C:\Users\pentan\Desktop\bullet\Bullet-Target-release.cmake;C:\Users\pentan\Desktop\bullet\Bullet-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\BulletConfig.cmake;C:\Users\pentan\Desktop\bullet\BulletConfigVersion.cmake;C:\Users\pentan\Desktop\bullet\BulletTargets.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;C:\Users\pentan\Desktop\bullet\build\CMakeFiles\4.2.3\CMakeSystem.cmake;C:\Users\pentan\Desktop\bullet\cmakedeps_macros.cmake;C:\Users\pentan\Desktop\bullet\conan_toolchain.cmake;C:\Users\pentan\Desktop\bullet\glew-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glew-config-version.cmake;C:\Users\pentan\Desktop\bullet\glew-config.cmake;C:\Users\pentan\Desktop\bullet\glew-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glewTargets.cmake;C:\Users\pentan\Desktop\bullet\glfw3-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config-version.cmake;C:\Users\pentan\Desktop\bullet\glfw3-config.cmake;C:\Users\pentan\Desktop\bullet\glfw3-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glfw3Targets.cmake;C:\Users\pentan\Desktop\bullet\glm-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glm-config-version.cmake;C:\Users\pentan\Desktop\bullet\glm-config.cmake;C:\Users\pentan\Desktop\bullet\glm-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\glmTargets.cmake;C:\Users\pentan\Desktop\bullet\glu-Target-release.cmake;C:\Users\pentan\Desktop\bullet\glu-config-version.cmake;C:\Users\pentan\Desktop\bullet\glu-config.cmake;C:\Users\pentan\Desktop\bullet\glu-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\gluTargets.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-Target-release.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config-version.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-config.cmake;C:\Users\pentan\Desktop\bullet\opengl_system-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\opengl_systemTargets.cmake;C:\Users\pentan\Desktop\bullet\stb-Target-release.cmake;C:\Users\pentan\Desktop\bullet\stb-config-version.cmake;C:\Users\pentan\Desktop\bullet\stb-config.cmake;C:\Users\pentan\Desktop\bullet\stb-release-x86_64-data.cmake;C:\Users\pentan\Desktop\bullet\stbTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\pentan\Desktop\bullet\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\pentan\Desktop\bullet\main.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\pentan\Desktop\bullet\build\ZERO_CHECK.vcxproj">
+      <Project>{4FAB4771-8F7D-3E40-8027-C7CF104D3586}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

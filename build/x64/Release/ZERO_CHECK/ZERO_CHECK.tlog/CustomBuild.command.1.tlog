@@ -1,0 +1,10 @@
+^C:\USERS\PENTAN\DESKTOP\BULLET\BUILD\CMAKEFILES\336D0494EB08569BEABF26274A9ECDF9\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/pentan/Desktop/bullet -BC:/Users/pentan/Desktop/bullet/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/pentan/Desktop/bullet/build/dakimakura.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

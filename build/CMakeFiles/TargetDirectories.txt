@@ -1,0 +1,3 @@
+C:/Users/pentan/Desktop/bullet/build/CMakeFiles/dakimakura.dir
+C:/Users/pentan/Desktop/bullet/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/pentan/Desktop/bullet/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,15 @@
+[requires]
+bullet3/3.25
+glfw/3.3.8
+glew/2.2.0
+glm/0.9.9.8
+stb/cci.20230920
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[options]
+bullet3/*:double_precision=False
+bullet3/*:shared=False
+glew/*:shared=False

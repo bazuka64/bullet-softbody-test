@@ -1,0 +1,69 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXInformation.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeGenericSystem.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeRCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Compiler/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Compiler/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenGL.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Linker/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Linker/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake
+C:/Users/pentan/.conan2/p/b/bulle4e14d26a6b243/p/lib/cmake/bullet/conan-official-bullet3-variables.cmake
+C:/Users/pentan/Desktop/bullet/Bullet-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/Bullet-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/BulletConfig.cmake
+C:/Users/pentan/Desktop/bullet/BulletConfigVersion.cmake
+C:/Users/pentan/Desktop/bullet/BulletTargets.cmake
+C:/Users/pentan/Desktop/bullet/CMakeLists.txt
+C:/Users/pentan/Desktop/bullet/build/CMakeFiles/4.2.3/CMakeCXXCompiler.cmake
+C:/Users/pentan/Desktop/bullet/build/CMakeFiles/4.2.3/CMakeRCCompiler.cmake
+C:/Users/pentan/Desktop/bullet/build/CMakeFiles/4.2.3/CMakeSystem.cmake
+C:/Users/pentan/Desktop/bullet/cmakedeps_macros.cmake
+C:/Users/pentan/Desktop/bullet/conan_toolchain.cmake
+C:/Users/pentan/Desktop/bullet/glew-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/glew-config-version.cmake
+C:/Users/pentan/Desktop/bullet/glew-config.cmake
+C:/Users/pentan/Desktop/bullet/glew-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/glewTargets.cmake
+C:/Users/pentan/Desktop/bullet/glfw3-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/glfw3-config-version.cmake
+C:/Users/pentan/Desktop/bullet/glfw3-config.cmake
+C:/Users/pentan/Desktop/bullet/glfw3-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/glfw3Targets.cmake
+C:/Users/pentan/Desktop/bullet/glm-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/glm-config-version.cmake
+C:/Users/pentan/Desktop/bullet/glm-config.cmake
+C:/Users/pentan/Desktop/bullet/glm-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/glmTargets.cmake
+C:/Users/pentan/Desktop/bullet/glu-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/glu-config-version.cmake
+C:/Users/pentan/Desktop/bullet/glu-config.cmake
+C:/Users/pentan/Desktop/bullet/glu-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/gluTargets.cmake
+C:/Users/pentan/Desktop/bullet/opengl_system-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/opengl_system-config-version.cmake
+C:/Users/pentan/Desktop/bullet/opengl_system-config.cmake
+C:/Users/pentan/Desktop/bullet/opengl_system-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/opengl_systemTargets.cmake
+C:/Users/pentan/Desktop/bullet/stb-Target-release.cmake
+C:/Users/pentan/Desktop/bullet/stb-config-version.cmake
+C:/Users/pentan/Desktop/bullet/stb-config.cmake
+C:/Users/pentan/Desktop/bullet/stb-release-x86_64-data.cmake
+C:/Users/pentan/Desktop/bullet/stbTargets.cmake
